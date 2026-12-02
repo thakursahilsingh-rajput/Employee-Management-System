@@ -1,0 +1,11 @@
+# Compiled programs and object files
+*.exe
+*.o
+*.out
+employee
+
+# Runtime employee and attendance records (may contain personal data)
+data/*.dat
+
+# Editor settings
+.vscode/
